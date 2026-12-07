@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 290" role="img" aria-labelledby="floor-title floor-desc">
+<title id="floor-title">A small weighted museum grid</title>
+<desc id="floor-desc">Start at upper left and goal at lower right. The room to the right of start is crowded, middle room is closed. A path follows the left and bottom edges.</desc>
+<rect width="530" height="290" rx="15" fill="#f3f8fc"/>
+<g stroke="#7393ab" stroke-width="2" fill="#fff">
+<rect x="24" y="26" width="230" height="230"/>
+<path d="M100 26v230m77-230v230M24 103h230M24 179h230"/>
+<rect x="101" y="27" width="75" height="75" fill="#ffe4ab"/>
+<rect x="101" y="104" width="75" height="74" fill="#d4dce3"/>
+</g>
+<polyline points="63,65 63,141 63,218 138,218 215,218" stroke="#145f66" stroke-width="5" fill="none"/>
+<g fill="#145f66"><circle cx="63" cy="65" r="8"/><circle cx="215" cy="218" r="8"/></g>
+<g font-family="sans-serif" fill="#172f42" font-size="17">
+<text x="275" y="62">Start upper left</text><text x="275" y="105">Goal lower right</text>
+<text x="275" y="148">Amber room costs 4</text><text x="275" y="191">Gray room is closed</text>
+<text x="275" y="234">White rooms cost 1</text></g>
+</svg>

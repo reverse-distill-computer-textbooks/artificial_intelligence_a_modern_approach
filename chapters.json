@@ -1,0 +1,152 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Part I: Artificial Intelligence"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Intelligent Agents",
+    "part": "Part I: Artificial Intelligence"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Solving Problems by Searching",
+    "part": "Part II: Problem-solving"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Search in Complex Environments",
+    "part": "Part II: Problem-solving"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Adversarial Search and Games",
+    "part": "Part II: Problem-solving"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Constraint Satisfaction Problems",
+    "part": "Part II: Problem-solving"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Logical Agents",
+    "part": "Part III: Knowledge, reasoning, and planning"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · First-Order Logic",
+    "part": "Part III: Knowledge, reasoning, and planning"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Inference in First-Order Logic",
+    "part": "Part III: Knowledge, reasoning, and planning"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Knowledge Representation",
+    "part": "Part III: Knowledge, reasoning, and planning"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Automated Planning",
+    "part": "Part III: Knowledge, reasoning, and planning"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Quantifying Uncertainty",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Probabilistic Reasoning",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Probabilistic Reasoning over Time",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Probabilistic Programming",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Making Simple Decisions",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Making Complex Decisions",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Multiagent Decision Making",
+    "part": "Part IV: Uncertain knowledge and reasoning"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Learning from Examples",
+    "part": "Part V: Machine Learning"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Learning Probabilistic Models",
+    "part": "Part V: Machine Learning"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Deep Learning",
+    "part": "Part V: Machine Learning"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Reinforcement Learning",
+    "part": "Part V: Machine Learning"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Natural Language Processing",
+    "part": "Part VI: Communicating, perceiving, and acting"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Deep Learning for Natural Language Processing",
+    "part": "Part VI: Communicating, perceiving, and acting"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Computer Vision",
+    "part": "Part VI: Communicating, perceiving, and acting"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Robotics",
+    "part": "Part VI: Communicating, perceiving, and acting"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Philosophy, Ethics, and Safety of AI",
+    "part": "Part VII: Conclusions"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · The Future of AI",
+    "part": "Part VII: Conclusions"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Mathematical Background",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Notes on Languages and Algorithms",
+    "part": "Appendices"
+  }
+]
